@@ -4,6 +4,10 @@ const app = express();
 
 app.use(express.json());
 
+app.get("/", (req, res) => {
+  res.send("WhatsApp Bot Running");
+});
+
 const VERIFY_TOKEN = "screenshot_gallery_bot";
 
 app.get("/webhook", (req, res) => {
